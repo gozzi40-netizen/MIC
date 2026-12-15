@@ -5,3 +5,5 @@
 
 
 .wish .wish-title{font-family:inherit;font-size:15px;font-weight:700;line-height:1.35;letter-spacing:0;max-width:145px;min-height:41px;display:flex;align-items:center;justify-content:center}.caption{font-size:11px;line-height:1.45}h1{font-family:inherit;letter-spacing:1px}.eyebrow,.scene-label{letter-spacing:1px}.mic-cloud span{letter-spacing:3px}
+
+.card-art{width:100%;margin:18px 0 24px;border-radius:28px;overflow:hidden;border:1px solid #ffffff24;box-shadow:0 12px 32px #00000024}.card-art img{display:block;width:100%;height:auto}
