@@ -1,8 +1,4 @@
 const status = document.querySelector('#status');
-const portrait = document.querySelector('#portrait');
-function missingImage(){portrait.hidden=true;document.querySelector('#placeholder').hidden=false;}
-portrait.addEventListener('error',missingImage);
-if(portrait.complete && !portrait.naturalWidth) missingImage();
 const STORAGE_KEY='mic-signal-recipient';
 const setup=document.querySelector('#setup');
 const wishes=document.querySelector('.wishes');

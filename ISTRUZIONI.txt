@@ -1,45 +1,17 @@
-MIC SIGNAL — ISTRUZIONI
+MIC SIGNAL — AGGIORNAMENTO MIC SEGNALE
 
-1. IMMAGINE
-Inserisci la tua immagine PNG nella cartella assets e chiamala couple.png.
-Il riquadro è già predisposto: non occorre modificare il codice.
-Senza immagine viene mostrato un segnaposto con la casetta e «mic ♥ mic».
-Per usare un JPG modifica assets/couple.png in index.html e sw.js.
+Grafica: proiettore nel cielo notturno con MIC al posto del pipistrello.
+Ogni messaggio inizia con «🚨 Attivazione emergenza MIC segnale!» seguito dalla richiesta.
+Il numero resta salvato solo sul dispositivo. Nessun numero personale incluso nei file.
 
-2. PUBBLICAZIONE
-Questo ZIP contiene una PWA, non un file IPA: non si installa direttamente
-aprendo lo ZIP su iPhone. Prima estrailo e pubblica i file su un sito HTTPS.
-Render: crea uno Static Site dal repository con questi file alla radice;
-Build Command vuoto, Publish Directory: .
-GitHub Pages: carica i file alla radice di un repository, poi Settings >
-Pages > Deploy from a branch > main > / (root).
-Mantieni index.html, sw.js e manifest.webmanifest nella stessa cartella.
+PUBBLICAZIONE
+Estrai lo ZIP e carica il contenuto nella radice del repository MIC, sostituendo i file.
+Non caricare lo ZIP intero. Premi Commit changes e attendi GitHub Pages.
+La versione della cache è mic-signal-v5. Aprire online, chiudere e riaprire la PWA.
+Il numero già configurato rimane salvato.
 
-3. INSTALLAZIONE IPHONE
-Apri il link HTTPS in Safari, tocca Condividi > Aggiungi alla schermata Home.
-Attiva «Apri come app» se proposto, poi Aggiungi.
-
-4. FUNZIONAMENTO
-Sei pulsanti: Ho bisogno di te, Massaggio, Cuddles, Cenetta, Vino, Passeggita.
-Al primo avvio: «Inserisci il numero del tuo mic». Inserisci il numero con
-prefisso internazionale (es. +39 per l’Italia). Viene salvato in localStorage
-solo sul dispositivo, non nel repository o su un backend. È modificabile
-con «Cambia il numero del tuo mic». Cancellando i dati del sito va reinserito.
-Configuralo aprendo la PWA dalla Home: Safari e la PWA possono avere dati separati.
-Ognuno dei sei pulsanti apre WhatsApp con il messaggio già scritto.
-Occorre premere Invia in WhatsApp. La PWA non verifica invio o ricezione.
-La schermata funziona offline dopo la prima visita; per WhatsApp serve rete.
-Nessun backend, tracking, abbonamento o credenziale. Il numero non è incluso nei file distribuiti. È comunque visibile sul dispositivo
-e nel link quando si apre WhatsApp. Il sito non ha autenticazione.
-Il numero della compagna non è incluso.
-
-5. AGGIORNAMENTI
-Modifica testi e link in index.html, stile in style.css.
-Dopo una modifica incrementa la versione CACHE in sw.js, poi chiudi e riapri
-la PWA perché il nuovo service worker si attivi.
-
-6. PROVA FINALE DA ESEGUIRE
-Dall'iPhone della compagna apri la PWA, premi un pulsante, verifica numero e
-testo in WhatsApp e premi Invia. Conferma la ricezione sull'altro iPhone
-bloccato. Notifiche e Full immersion dipendono dalle impostazioni iOS.
-Pubblicazione, QR del link definitivo e test reale non ancora effettuati.
+La grafica del segnale sostituisce la foto nella schermata principale.
+Le icone gatto/cuore rimangono incluse. Non eliminare eventuali foto già nel repository.
+Per installare: Safari > Condividi > Aggiungi alla schermata Home.
+Per inviare: selezionare un pulsante e poi premere Invia su WhatsApp.
+La PWA non conferma consegna o lettura. Test reale sugli iPhone ancora necessario.
