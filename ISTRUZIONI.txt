@@ -1,13 +1,13 @@
 MIC SIGNAL — AGGIORNAMENTO MIC SEGNALE
 
 Grafica: proiettore nel cielo notturno con MIC al posto del pipistrello.
-Ogni messaggio inizia con «🚨 Attivazione emergenza MIC segnale!» seguito dalla richiesta.
+Ogni messaggio inizia con «🚨 Attivazione emergenza mic segnale!» seguita dalla richiesta.
 Il numero resta salvato solo sul dispositivo. Nessun numero personale incluso nei file.
 
 PUBBLICAZIONE
 Estrai lo ZIP e carica il contenuto nella radice del repository MIC, sostituendo i file.
 Non caricare lo ZIP intero. Premi Commit changes e attendi GitHub Pages.
-La versione della cache è mic-signal-v5. Aprire online, chiudere e riaprire la PWA.
+Aprire online, chiudere e riaprire la PWA.
 Il numero già configurato rimane salvato.
 
 La grafica del segnale sostituisce la foto nella schermata principale.

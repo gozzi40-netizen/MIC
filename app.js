@@ -7,7 +7,7 @@ const error=document.querySelector('#pair-error');
 const change=document.querySelector('#change-mic');
 let recipient='';
 try {const saved=localStorage.getItem(STORAGE_KEY);if(/^[1-9]\d{7,14}$/.test(saved||''))recipient=saved;}catch{}
-function connection(){status.textContent=!navigator.onLine?'Sei offline. Torna online per inviare il tuo messaggio.':recipient?'Scegli un desiderio. Su WhatsApp, tocca Invia. ❤️':'Il nostro piccolo mondo, a un tocco da te. ♡';}
+function connection(){status.textContent=!navigator.onLine?'Sei offline. Torna online per inviare il tuo messaggio.':recipient?'Scegli un desiderio. Su WhatsApp tocca «Invia» ❤️':'Il nostro piccolo mondo, a un tocco da te ♡';}
 function render(){
  setup.hidden=Boolean(recipient);wishes.hidden=!recipient;change.hidden=!recipient;
  document.querySelectorAll('.wish').forEach(link=>{link.href=recipient?'https://wa.me/'+recipient+'?text='+encodeURIComponent(link.dataset.message):'#setup';});
@@ -25,7 +25,7 @@ document.querySelector('#pair-form').addEventListener('submit',event=>{
 change.addEventListener('click',()=>{phone.value='+'+recipient;setup.hidden=false;wishes.hidden=true;change.hidden=true;error.textContent='';phone.focus();});
 document.querySelectorAll('.wish').forEach(link=>link.addEventListener('click',event=>{
  if(!recipient||!navigator.onLine){event.preventDefault();connection();return;}
- status.textContent='Manca solo un tocco: premi Invia su WhatsApp. ❤️';
+ status.textContent='Manca solo un tocco: premi «Invia» su WhatsApp ❤️';
 }));
 window.addEventListener('online',connection);window.addEventListener('offline',connection);render();
 if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&!navigator.standalone&&!matchMedia('(display-mode: standalone)').matches) document.querySelector('#install').hidden=false;
